@@ -1,5 +1,24 @@
 [
   {
+    "id": 462873155,
+    "tag_name": "v2.4.9",
+    "name": "v2.4.9",
+    "published_at": "2026-11-30T03:14:53Z",
+    "html_url": "https://github.com/RagnarokManifests/games/releases/tag/v2.4.9",
+    "assets": [
+      {
+        "name": "rgk_2.4.9_x64-setup.exe",
+        "size": 18118559,
+        "browser_download_url": "https://github.com/RagnarokManifests/games/releases/download/v2.4.9/rgk_2.4.9_x64-setup.exe"
+      },
+      {
+        "name": "rgk_2.4.9_x64-setup.zip",
+        "size": 18102929,
+        "browser_download_url": "https://github.com/RagnarokManifests/paginatst/releases/download/zip-v2.4.9/rgk_2.4.9_x64-setup.zip"
+      }
+    ]
+  },
+  {
     "id": 457724291,
     "tag_name": "v2.4.8",
     "name": "v2.4.8",
@@ -10,11 +29,6 @@
         "name": "rgk_2.4.8_x64-setup.exe",
         "size": 18112898,
         "browser_download_url": "https://github.com/RagnarokManifests/games/releases/download/v2.4.8/rgk_2.4.8_x64-setup.exe"
-      },
-      {
-        "name": "rgk_2.4.8_x64-setup.zip",
-        "size": 18097445,
-        "browser_download_url": "https://github.com/RagnarokManifests/paginatst/releases/download/zip-v2.4.8/rgk_2.4.8_x64-setup.zip"
       }
     ]
   },
@@ -57,20 +71,6 @@
         "name": "rgk_2.4.5_x64-setup.exe",
         "size": 16330949,
         "browser_download_url": "https://github.com/RagnarokManifests/games/releases/download/v2.4.5/rgk_2.4.5_x64-setup.exe"
-      }
-    ]
-  },
-  {
-    "id": 450884639,
-    "tag_name": "v2.4.4",
-    "name": "v2.4.4",
-    "published_at": "2026-11-19T04:36:07Z",
-    "html_url": "https://github.com/RagnarokManifests/games/releases/tag/v2.4.4",
-    "assets": [
-      {
-        "name": "rgk_2.4.4_x64-setup.exe",
-        "size": 15608500,
-        "browser_download_url": "https://github.com/RagnarokManifests/games/releases/download/v2.4.4/rgk_2.4.4_x64-setup.exe"
       }
     ]
   }
